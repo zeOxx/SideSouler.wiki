@@ -2,6 +2,7 @@
 - Happy New Year!
 - Reworked tiles so they are now drawn from a sprite-sheet instead of separate sprites.
 - Adding and removing tiles within the editor is temporarily disabled.
+- Added on-screen box for mouse coordinates
 
 ###December 31st (31/12/2012)
 - Created repo, yay!
