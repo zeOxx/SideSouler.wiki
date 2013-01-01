@@ -1,3 +1,8 @@
+###January 2nd (02/01/2013)
+- Happy New Year!
+- Reworked tiles so they are now drawn from a sprite-sheet instead of separate sprites.
+- Adding and removing tiles within the editor is temporarily disabled.
+
 ###December 31st (31/12/2012)
 - Created repo, yay!
 - Created wiki, yay!
