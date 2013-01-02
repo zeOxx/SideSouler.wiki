@@ -3,7 +3,9 @@
 - Reworked tiles so they are now drawn from a sprite-sheet instead of separate sprites.
 - Adding and removing tiles within the editor is temporarily disabled.
 - Added on-screen box for mouse coordinates
-- Changed tilesize from 64x64 to 32x32
+- Changed tile size from 64x64 to 32x32
+- Did Issue #1. (https://github.com/zeOxx/SideSouler/issues/1)
+- Played around with loading content differently. No idea if this is better or even correct, but it works!
 
 ###December 31st (31/12/2012)
 - Created repo, yay!
