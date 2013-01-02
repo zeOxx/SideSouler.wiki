@@ -3,6 +3,7 @@
 - Reworked tiles so they are now drawn from a sprite-sheet instead of separate sprites.
 - Adding and removing tiles within the editor is temporarily disabled.
 - Added on-screen box for mouse coordinates
+- Changed tilesize from 64x64 to 32x32
 
 ###December 31st (31/12/2012)
 - Created repo, yay!
