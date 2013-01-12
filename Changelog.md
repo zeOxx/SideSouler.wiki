@@ -1,3 +1,11 @@
+###January 12th (12/01/2013)
+- Grid removed from view mode
+- Tilesheets now "fully" implemented!
+- Closed [Issue #2] (https://github.com/zeOxx/SideSouler/issues/2)
+- Changed size of the right dialogbox to accommodate the width of the tilesheet
+- Adding and removing tiles are back in and works like a charm!
+    - When in edit mode, click the tile you want to place and go to town!
+
 ###January 2nd (02/01/2013)
 - Happy New Year!
 - Reworked tiles so they are now drawn from a sprite-sheet instead of separate sprites.
