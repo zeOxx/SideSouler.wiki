@@ -1,3 +1,7 @@
+###January 13th (13/01/2013)
+- Added new tile sheet
+- Fixed a bug where only the first row in a sheet was selectable
+
 ###January 12th (12/01/2013)
 - Grid removed from view mode
 - Tilesheets now "fully" implemented!
