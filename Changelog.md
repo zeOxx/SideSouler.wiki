@@ -1,6 +1,7 @@
 ###January 16th (16/01/2013)
 - Added simple help dialog.
     - Accessed by pressing F1
+- Preparing UI changes
 
 ###January 13th (13/01/2013)
 - Added new tile sheet
