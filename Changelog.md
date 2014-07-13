@@ -1,3 +1,6 @@
+###July 11th (11/07/2014)
+- Moved the project to the newest version of Monogame, 3.2.
+
 ###January 16th (16/01/2013)
 - Added simple help dialog.
     - Accessed by pressing F1
