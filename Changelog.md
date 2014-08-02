@@ -1,3 +1,6 @@
+###August 3rd (03/08/2014)
+- Started adding items and menus.
+
 ###July 11th (11/07/2014)
 - Moved the project to the newest version of Monogame, 3.2.
 
