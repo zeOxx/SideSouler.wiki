@@ -1,19 +1,19 @@
-###August 3rd (03/08/2014)
+### August 3rd (03/08/2014)
 - Started adding items and menus.
 
-###July 11th (11/07/2014)
+### July 11th (11/07/2014)
 - Moved the project to the newest version of Monogame, 3.2.
 
-###January 16th (16/01/2013)
+### January 16th (16/01/2013)
 - Added simple help dialog.
     - Accessed by pressing F1
 - Preparing UI changes
 
-###January 13th (13/01/2013)
+### January 13th (13/01/2013)
 - Added new tile sheet
 - Fixed a bug where only the first row in a sheet was selectable
 
-###January 12th (12/01/2013)
+### January 12th (12/01/2013)
 - Grid removed from view mode
 - Tilesheets now "fully" implemented!
 - Closed [Issue #2] (https://github.com/zeOxx/SideSouler/issues/2)
@@ -21,7 +21,7 @@
 - Adding and removing tiles are back in and works like a charm!
     - When in edit mode, click the tile you want to place and go to town!
 
-###January 2nd (02/01/2013)
+### January 2nd (02/01/2013)
 - Happy New Year!
 - Reworked tiles so they are now drawn from a sprite-sheet instead of separate sprites.
 - Adding and removing tiles within the editor is temporarily disabled.
@@ -31,7 +31,7 @@
 - Played around with loading content differently. No idea if this is better or even correct, but it works!
 - Added FPS and UPS counters to the window title
 
-###December 31st (31/12/2012)
+### December 31st (31/12/2012)
 - Created repo, yay!
 - Created wiki, yay!
 - Editor now functional to a certain point. 
